@@ -1,0 +1,4 @@
+/* Reset or empty App.css to avoid conflicts with global index.css */
+#root {
+  width: 100%;
+}
